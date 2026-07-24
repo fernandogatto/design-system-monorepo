@@ -1,0 +1,35 @@
+import { Meta } from "@storybook/blocks";
+
+<Meta title="Introdução" />
+
+# Design System
+
+Biblioteca de componentes React com tokens de design, ícones e um conjunto de
+componentes de UI prontos para produção.
+
+## Pacotes
+
+| Pacote | Descrição |
+| --- | --- |
+| `@ds/tokens` | Cores, espaçamento, tipografia, raios e sombras |
+| `@ds/icons` | Ícones SVG em React |
+| `@ds/ui` | Componentes: Button, Input, Modal, Select, Toast, Table, Calendar, Upload |
+
+## Instalação
+
+```bash
+npm install @ds/ui @ds/tokens @ds/icons
+```
+
+```tsx
+import { Button } from "@ds/ui";
+import "@ds/ui/dist/index.css";
+
+function App() {
+  return <Button variant="primary">Salvar</Button>;
+}
+```
+
+Navegue pelo menu lateral em **Componentes** para ver cada componente, suas
+variações e a documentação de props (aba *Docs*, gerada automaticamente a
+partir dos `argTypes` e comentários JSDoc).
